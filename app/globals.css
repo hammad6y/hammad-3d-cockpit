@@ -1,0 +1,285 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow Condensed Fallback', ui-sans-serif, sans-serif;
+
+  --color-volt: var(--volt);
+  --color-frost: var(--frost);
+  --color-abyss: var(--abyss);
+  --color-panel: var(--panel);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: dark;
+  /* palette: abyss, panel, volt blue, frost cyan, ice white */
+  --abyss: #04060b;
+  --panel: #0b1120;
+  --volt: #2f7dff;
+  --frost: #7cd4ff;
+
+  --background: var(--abyss);
+  --foreground: #e6edf7;
+  --card: var(--panel);
+  --card-foreground: #e6edf7;
+  --popover: var(--panel);
+  --popover-foreground: #e6edf7;
+  --primary: var(--volt);
+  --primary-foreground: #e6edf7;
+  --secondary: #101a2e;
+  --secondary-foreground: #e6edf7;
+  --muted: #101a2e;
+  --muted-foreground: #8a9ab5;
+  --accent: var(--frost);
+  --accent-foreground: var(--abyss);
+  --destructive: #ff4d5e;
+  --border: rgb(124 212 255 / 0.12);
+  --input: rgb(124 212 255 / 0.18);
+  --ring: var(--volt);
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .bg-abyss-field {
+    background-color: var(--abyss);
+    background-image:
+      radial-gradient(ellipse 60% 40% at 80% 0%, rgb(47 125 255 / 0.16), transparent 70%),
+      radial-gradient(ellipse 50% 35% at 0% 55%, rgb(124 212 255 / 0.07), transparent 70%),
+      linear-gradient(rgb(124 212 255 / 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(124 212 255 / 0.035) 1px, transparent 1px);
+    background-size: auto, auto, 64px 64px, 64px 64px;
+  }
+  .text-glow {
+    text-shadow:
+      0 0 18px rgb(47 125 255 / 0.65),
+      0 0 48px rgb(47 125 255 / 0.35);
+  }
+  .glow-volt {
+    box-shadow:
+      0 0 0 1px rgb(124 212 255 / 0.35),
+      0 0 24px rgb(47 125 255 / 0.45),
+      0 0 80px rgb(47 125 255 / 0.2);
+  }
+  .glow-soft {
+    box-shadow:
+      0 0 0 1px rgb(124 212 255 / 0.12),
+      0 20px 80px -20px rgb(47 125 255 / 0.35);
+  }
+  .glass {
+    background: rgb(11 17 32 / 0.6);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+  .text-chrome {
+    background: linear-gradient(180deg, #ffffff 0%, #c9dcf5 45%, #6f8fb8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-volt-gradient {
+    background: linear-gradient(90deg, var(--frost), var(--volt));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes scan {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes portal-open {
+  0% {
+    clip-path: circle(0% at var(--ox, 50%) var(--oy, 50%));
+    filter: brightness(2.2) saturate(1.6) hue-rotate(-12deg);
+  }
+  60% {
+    filter: brightness(1.25) saturate(1.2);
+  }
+  100% {
+    clip-path: circle(150% at var(--ox, 50%) var(--oy, 50%));
+    filter: none;
+  }
+}
+
+@keyframes portal-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes spark {
+  0% {
+    transform: translate(-50%, -50%) translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes flash {
+  0% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-portal {
+  animation: portal-open 1.15s cubic-bezier(0.65, 0, 0.25, 1) both;
+}
+
+.animate-portal-ring {
+  animation: portal-ring 1.15s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.animate-spark {
+  animation: spark 1s cubic-bezier(0.1, 0.8, 0.3, 1) both;
+}
+
+.animate-flash {
+  animation: flash 0.9s ease-out both;
+}
+
+.animate-float {
+  animation: float-y 6s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+.animate-rise {
+  animation: rise-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.animate-scan {
+  animation: scan 3.2s linear infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.8s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-rise,
+  .animate-scan,
+  .animate-pulse-ring,
+  .animate-float,
+  .animate-portal-ring,
+  .animate-spark {
+    animation: none;
+  }
+  .animate-portal {
+    animation-duration: 0.01ms;
+  }
+  .animate-flash {
+    animation: none;
+    opacity: 0;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
