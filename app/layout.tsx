@@ -11,9 +11,9 @@ const _barlow = Barlow_Condensed({
 })
 
 export const metadata: Metadata = {
-  title: 'Hammad Abrar — Creative Developer, Esports Coach & Systems Builder',
+  title: 'Hammad Abrar — Creative Frontend & Full-Stack Web Developer',
   description:
-    'Portfolio of Hammad Abrar: web developer (HTML, CSS, JavaScript, PHP, Laravel, MySQL), CS:GO esports coach at Esports Academy Pakistan, co-owner of Sky Wheels and a 12+ year PC and systems builder.',
+    'Portfolio of Hammad Abrar: Creative Frontend & Full-Stack Web Developer specializing in HTML5, CSS3, JavaScript, Next.js, TypeScript, Three.js, PHP, Laravel, MySQL, and AI-native UI workflows.',
   generator: 'v0.app',
   icons: {
     icon: [

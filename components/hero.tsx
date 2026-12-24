@@ -14,7 +14,7 @@ export function Hero() {
               <span aria-hidden="true" className="animate-pulse-ring absolute inset-0 rounded-full bg-frost" />
               <span className="relative size-2.5 rounded-full bg-frost" />
             </span>
-            Open to web, coaching &amp; tech roles — Karachi, PK
+            Open to Frontend &amp; Full-Stack Web Roles — Karachi, PK (Remote Worldwide)
           </p>
 
           <h1
@@ -32,7 +32,7 @@ export function Hero() {
             className="animate-rise max-w-lg text-pretty text-lg leading-relaxed text-muted-foreground"
             style={{ animationDelay: '220ms' }}
           >
-            {"I'm Hammad Abrar — a web developer, CS:GO esports coach and co-owner of Sky Wheels, with 12+ years of hands-on time inside computers. Take the seat: switch my mood, the lighting and the camera on the rig."}
+            {"I'm Hammad Abrar — a Creative Frontend & Full-Stack Web Developer building fast, interactive web experiences with HTML5, CSS3, JavaScript, Next.js, TypeScript, PHP/Laravel, and AI-native workflows, backed by 12+ years inside computer systems. Take the seat: switch the mood, lighting, and camera on the rig."}
           </p>
 
           <div className="animate-rise flex flex-wrap items-center gap-3" style={{ animationDelay: '300ms' }}>
@@ -44,7 +44,7 @@ export function Hero() {
               <ArrowDownRight className="size-4 transition-transform group-hover:rotate-[-45deg]" aria-hidden="true" />
             </a>
             <a
-              href="https://wa.me/923253453082"
+              href="https://wa.me"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-panel/60 px-6 py-3.5 font-semibold transition-colors hover:border-frost hover:text-frost"

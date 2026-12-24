@@ -3,7 +3,7 @@ import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react'
 const channels = [
   { label: 'Primary email', value: 'hmzalt41@gmail.com', href: 'mailto:hmzalt41@gmail.com', icon: Mail },
   { label: 'Alt email', value: 'hammad.abrar@hotmail.com', href: 'mailto:hammad.abrar@hotmail.com', icon: Mail },
-  { label: 'Phone / WhatsApp', value: '0325 3453082', href: 'https://wa.me/923253453082', icon: MessageCircle },
+  { label: 'Phone / WhatsApp', value: '+92 325 3453082', href: 'https://wa.me/923253453082', icon: MessageCircle },
 ]
 
 const socials = [

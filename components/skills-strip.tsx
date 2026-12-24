@@ -1,16 +1,21 @@
 const items = [
+  'Next.js',
+  'React',
+  'TypeScript',
+  'Three.js',
+  'JavaScript',
+  'AI-Native Workflows',
   'HTML5',
   'CSS3',
-  'JavaScript',
   'PHP',
   'Laravel',
   'MySQL',
   'JSON',
   'WordPress',
   'Backend integrations',
+  'Retail & wholesale',
   'PC hardware',
   'Esports coaching',
-  'Retail & wholesale',
 ]
 
 export function SkillsStrip() {
